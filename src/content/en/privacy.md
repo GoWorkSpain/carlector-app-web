@@ -13,6 +13,7 @@ We only use the data needed for your account, scanning, your collection and the 
 | Data | What for | Legal basis | How long |
 | --- | --- | --- | --- |
 | Account: email, encrypted password, display name, username, language, avatar if any, and sign-in dates | Creating and keeping your account | Contract | Until you delete your account |
+| Invitation code, if you type one when you sign up | Knowing where new players come from | Legitimate interest | Until you delete your account |
 | Scan photos: up to 3 per scan, a crop of the first one and the light the camera measured | Identifying the car and checking it is real, not a photo of a screen | Contract | We do not keep them (section 3) |
 | Scan result: make, model, version, colour, lettering detected, confidence of the analysis, date and status | Creating your capture and, if needed, reviewing it | Contract | Until you delete your account |
 | Location: latitude, longitude, accuracy and time | Saving where you saw the car and showing it on maps | Consent | Until you delete your account |
@@ -23,6 +24,7 @@ We only use the data needed for your account, scanning, your collection and the 
 | Legal acceptance: version and dates | Showing what you accepted | Legitimate interest | Until you delete your account |
 | Reports and moderation: who reports, whom or what, reason, status and notes | Keeping the community safe, applying suspensions and complying with the law | Legitimate interest and legal obligation | One year after the report is closed |
 | Security: IP address, app version and technical logs | Limiting abuse, fixing faults and telling you when you need to update the app | Legitimate interest | IP: in memory, a few minutes. Logs: 30 days |
+| Error reports: the fault, the app version, the phone's model and system, and a random identifier of the installation. Never your name, email, photos or location | Knowing when the app fails and fixing it | Legitimate interest | 90 days at most |
 
 On your phone we store your session, language and app theme. We use no advertising and no third-party analytics tools.
 
@@ -35,6 +37,8 @@ If you scan without a connection, the photos wait inside the app, on your phone,
 To identify the car, we send the photos, the crop and the measured light to Google through its Gemini service. Google does not use them to improve its products, but keeps the request and the response for up to 55 days to detect abuse.
 
 Try to make the photo show only the car. If people or number plates appear, that image goes through the analysis too.
+
+If you want, the app saves a copy of those photos in your phone's gallery. That copy is yours: we do not receive it or see your other photos. You can turn it off in your profile.
 
 ## 4. Automated identification
 
@@ -83,7 +87,8 @@ We do not sell your data. We only share it with the providers we need to run the
 | Google Maps (Android) and Apple Maps (iPhone) | Showing maps | Visible map area and technical device data | United States |
 | RevenueCat | Managing the subscription | User identifier and purchases | United States |
 | Apple and Google | Payments and sending notifications | Purchase data and push identifier | Depends on each store |
-| Expo | Sending notifications | Push identifier and notification text | United States |
+| Expo | Sending notifications and app updates | Push identifier, notification text and technical data of the installation | United States |
+| Sentry | Telling us about errors in the app | Error reports | European Union |
 | IONOS | Sending account emails | Email and recovery code | European Union |
 
 Card artwork is created with OpenAI from catalogue data and the car's colour. We do not send OpenAI your photos or your personal data.

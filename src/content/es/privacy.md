@@ -13,6 +13,7 @@ Solo tratamos los datos necesarios para que funcionen la cuenta, el escaneo, la 
 | Datos | Para qué | Base legal | Cuánto tiempo |
 | --- | --- | --- | --- |
 | Cuenta: email, contraseña cifrada, nombre visible, nombre de usuario, idioma, avatar si existe y fechas de acceso | Crear y mantener tu cuenta | Contrato | Hasta que borres la cuenta |
+| Código de invitación, si escribes uno al registrarte | Saber de dónde vienen los jugadores nuevos | Interés legítimo | Hasta que borres la cuenta |
 | Fotos del escaneo: hasta 3 por escaneo, un recorte de la primera y la luz que midió la cámara | Identificar el coche y comprobar que es real, no una foto de una pantalla | Contrato | No las guardamos (sección 3) |
 | Resultado del escaneo: marca, modelo, versión, color, letras detectadas, confianza del análisis, fecha y estado | Crear tu captura y, si hace falta, revisarla | Contrato | Hasta que borres la cuenta |
 | Ubicación: latitud, longitud, precisión y hora | Guardar dónde viste el coche y mostrarlo en mapas | Consentimiento | Hasta que borres la cuenta |
@@ -23,6 +24,7 @@ Solo tratamos los datos necesarios para que funcionen la cuenta, el escaneo, la 
 | Aceptación legal: versión y fechas | Demostrar qué aceptaste | Interés legítimo | Hasta que borres la cuenta |
 | Reportes y moderación: quién reporta, a quién o qué, motivo, estado y notas | Mantener la comunidad segura, aplicar suspensiones y cumplir la ley | Interés legítimo y obligación legal | Un año desde que se cierra el reporte |
 | Seguridad: dirección IP, versión de la app y registros técnicos | Limitar abusos, resolver fallos y avisarte si tienes que actualizar la app | Interés legítimo | IP: en memoria, unos minutos. Registros: 30 días |
+| Informes de errores: el fallo, la versión de la app, el modelo y sistema del móvil y un identificador aleatorio de la instalación. Sin tu nombre, tu email, tus fotos ni tu ubicación | Saber cuándo falla la app y arreglarla | Interés legítimo | 90 días como máximo |
 
 En tu móvil guardamos la sesión, el idioma y el tema de la app. No usamos publicidad ni herramientas de analítica de terceros.
 
@@ -35,6 +37,8 @@ Si escaneas sin conexión, las fotos esperan dentro de la app, en tu móvil, has
 Para identificar el coche, enviamos las fotos, el recorte y la luz medida a Google a través de su servicio Gemini. Google no las usa para mejorar sus productos, pero conserva la petición y la respuesta hasta 55 días para detectar abusos.
 
 Intenta que en la foto salga solo el coche. Si aparecen personas o matrículas, esa imagen también pasará por el análisis.
+
+Si quieres, la app guarda una copia de esas fotos en la galería de tu móvil. Esa copia es tuya: no la recibimos ni vemos tus otras fotos. Puedes desactivarlo en tu perfil.
 
 ## 4. Identificación automática
 
@@ -83,7 +87,8 @@ No vendemos tus datos. Solo los compartimos con los proveedores que necesitamos 
 | Google Maps (Android) y Apple Maps (iPhone) | Mostrar mapas | Zona visible del mapa y datos técnicos del dispositivo | Estados Unidos |
 | RevenueCat | Gestionar la suscripción | Identificador de usuario y compras | Estados Unidos |
 | Apple y Google | Cobros y envío de notificaciones | Datos de compra e identificador push | Según cada tienda |
-| Expo | Enviar notificaciones | Identificador push y texto del aviso | Estados Unidos |
+| Expo | Enviar notificaciones y actualizaciones de la app | Identificador push, texto del aviso y datos técnicos de la instalación | Estados Unidos |
+| Sentry | Avisarnos de los errores de la app | Informes de errores | Unión Europea |
 | IONOS | Enviar correos de la cuenta | Email y código de recuperación | Unión Europea |
 
 Las ilustraciones de las cartas se crean con OpenAI a partir de los datos del catálogo y del color del coche. No enviamos a OpenAI tus fotos ni tus datos personales.

@@ -11,7 +11,7 @@ const out = join(root, "docs");
 const DOMAIN = "carlector.goworkspain.com";
 
 /** The date shown as each document's version. Change it whenever a text changes. */
-const VERSION = { es: "9 de diciembre de 2026", en: "9 December 2026" };
+const VERSION = { es: "18 de diciembre de 2026", en: "18 December 2026" };
 
 const LANGS = {
   es: {
