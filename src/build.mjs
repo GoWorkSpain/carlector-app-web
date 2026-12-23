@@ -5,10 +5,20 @@
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import en from "./content/en/home.mjs";
+import es from "./content/es/home.mjs";
+import { logoFan, renderHome, storeButtons } from "./home.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "docs");
 const DOMAIN = "carlector.goworkspain.com";
+const HOME = { es, en };
+
+/** Launch day: set to true and build, and "coming soon" becomes the two store buttons. */
+const LAUNCHED = false;
+const STORES = LAUNCHED
+  ? { play: "https://play.google.com/store/apps/details?id=com.mercorentsolutions.carcollector", apple: "https://apps.apple.com/app/id6794876379" }
+  : null;
 
 /** The date shown as each document's version. Change it whenever a text changes. */
 const VERSION = { es: "18 de diciembre de 2026", en: "18 December 2026" };
@@ -114,7 +124,15 @@ function markdown(source) {
   return html.join("\n");
 }
 
+/** The home page's shortcuts to its own sections. */
+function sections(lang) {
+  const { nav } = HOME[lang];
+  const ids = lang === "es" ? ["rarezas", "albumes", "precio", "preguntas"] : ["rarities", "albums", "price", "questions"];
+  return `<nav class="nav">${[nav.rarities, nav.album, nav.price, nav.faq].map((label, index) => `<a href="#${ids[index]}">${label}</a>`).join("")}</nav>`;
+}
+
 function layout({ lang, path, title, description, body, bodyClass = "" }) {
+  const isHome = bodyClass === "home";
   const t = LANGS[lang];
   const other = LANGS[t.other];
   const otherPath = `${other.prefix}${path}`;
@@ -131,12 +149,26 @@ function layout({ lang, path, title, description, body, bodyClass = "" }) {
 <link rel="alternate" hreflang="en" href="https://${DOMAIN}/en${path}">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carlector">
+<meta property="og:title" content="${escapeHtml(title)}">
+<meta property="og:description" content="${escapeHtml(description)}">
+<meta property="og:url" content="https://${DOMAIN}${t.prefix}${path}">
+<meta property="og:image" content="https://${DOMAIN}/assets/img/og-${lang}.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070a10">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#c8d1dc">
+<link rel="preload" href="/assets/fonts/Orbitron_700Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-</head>
-<body class="${bodyClass}">
-<header class="top">
+${isHome ? `<link rel="stylesheet" href="/assets/home.css">
+<script>document.documentElement.classList.add("js")</script>
+` : ""}</head>
+<body${bodyClass ? ` class="${bodyClass}"` : ""}>
+${isHome ? '<div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>\n' : ""}<header class="top">
   <a class="brand" href="${t.prefix}/" aria-label="Carlector"><img src="/assets/img/carlector-mark.svg" alt="" width="34" height="34"><span>CAR<b>LECTOR</b></span></a>
-  <a class="lang" href="${otherPath}" hreflang="${t.other}" lang="${t.other}">${t.switchLabel}</a>
+  ${isHome && path === "/" ? sections(lang) : ""}<a class="lang" href="${otherPath}" hreflang="${t.other}" lang="${t.other}">${t.switchLabel}</a>
 </header>
 <main>
 ${body}
@@ -170,10 +202,11 @@ for (const lang of Object.keys(LANGS)) {
     const note = t.translationNote && page.id !== "support" ? `<p class="note">${t.translationNote}</p>` : "";
     write(`${t.prefix}${page.path}`, layout({ lang, path: page.path, title, description: t.homeDescription, body: `<article class="doc">${note}${markdown(source)}</article>` }));
   }
-  const home = readFileSync(join(root, "src", "content", lang, "home.html"), "utf8");
-  write(`${t.prefix}/`, layout({ lang, path: "/", title: t.homeTitle, description: t.homeDescription, body: home, bodyClass: "home" }));
+  write(`${t.prefix}/`, layout({ lang, path: "/", title: t.homeTitle, description: t.homeDescription, body: renderHome(HOME[lang], lang, STORES), bodyClass: "home" }));
   // Friend invitations shared from the app: /add/?u=<username> (assets/add.js fills in the name).
-  const invite = readFileSync(join(root, "src", "content", lang, "add.html"), "utf8");
+  const invite = readFileSync(join(root, "src", "content", lang, "add.html"), "utf8")
+    .replace("{{FAN}}", logoFan(HOME[lang], lang))
+    .replace("{{STORES}}", storeButtons(HOME[lang], STORES));
   write(`${t.prefix}/add/`, layout({ lang, path: "/add/", title: t.inviteTitle, description: t.homeDescription, body: invite, bodyClass: "home" }));
 }
 
