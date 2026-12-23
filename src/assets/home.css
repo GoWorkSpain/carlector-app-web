@@ -125,7 +125,7 @@ html, .home { overflow-x: clip; }
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 13px 13px 0; }
 .stats div { padding: 7px 12px 8px; border-radius: 13px; border: 1px solid var(--border); background: var(--stat); }
 .card dt { font-size: 13px; line-height: 1.3; color: var(--text-2); }
-.stats dd { font: 500 16px/1.3 Orbitron, sans-serif; color: var(--text); }
+.stats dd { font: 500 15px/1.3 Orbitron, sans-serif; color: var(--text); white-space: nowrap; }
 .flip-hint { display: block; margin: 12px 13px 13px; padding: 10px; border-radius: 99px; text-align: center; font-weight: 600; font-size: 14px; color: var(--text); border: 1.5px solid color-mix(in srgb, var(--r) 56%, transparent); background: color-mix(in srgb, var(--r) 18%, transparent); }
 .back-name { margin: 0 4px 8px; color: var(--text); }
 .specs { flex: 1; display: grid; align-content: space-evenly; }
@@ -150,7 +150,7 @@ html, .home { overflow-x: clip; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 34px; min-height: 0; padding: 12px 0 56px; }
   .hero-copy { text-align: center; } .lead { margin: 16px auto 22px; } .try { margin-top: 18px; }
 }
-@media (max-width: 420px) { .home main { padding-inline: 16px; } .card-stage { width: 300px; } }
+@media (max-width: 420px) { .home main { padding-inline: 16px; } .card-stage { width: 300px; } .stats dd { font-size: 14.5px; } }
 
 /* ---------- Small cards ---------- */
 .mini { position: relative; display: flex; flex-direction: column; text-align: left; border-radius: 18px; overflow: hidden; color: var(--text); border: 1.5px solid var(--r); border-bottom-width: 9px; background: var(--card-1); box-shadow: 0 0 26px -8px color-mix(in srgb, var(--r) 60%, transparent); }
