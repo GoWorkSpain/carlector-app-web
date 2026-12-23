@@ -1,5 +1,5 @@
 // Builds the Carlector website (legal pages, support and a home page) into docs/, which GitHub
-// Pages serves at carlector.goworkspain.com. No dependencies: the texts are plain Markdown in
+// Pages serves at carlector.app. No dependencies: the texts are plain Markdown in
 // src/content/<lang>/ and use only headings, paragraphs, lists, tables, bold and links.
 // Run with: node src/build.mjs
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -11,7 +11,7 @@ import { logoFan, renderHome, storeButtons } from "./home.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "docs");
-const DOMAIN = "carlector.goworkspain.com";
+const DOMAIN = "carlector.app";
 const HOME = { es, en };
 
 /** Launch day: set to true and build, and "coming soon" becomes the two store buttons. */
@@ -175,7 +175,7 @@ ${body}
 </main>
 <footer class="bottom">
   <nav>${nav}</nav>
-  <p>© 2026 ${t.rights} · <a href="mailto:info@goworkspain.com">info@goworkspain.com</a></p>
+  <p>© 2026 ${t.rights} · <a href="mailto:soporte@carlector.app">soporte@carlector.app</a></p>
 </footer>
 </body>
 </html>

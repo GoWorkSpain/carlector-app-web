@@ -37,7 +37,7 @@ In names, avatars and reports, the following are not allowed:
 
 You can report a user or a capture from the app, and block any user. People you block stop seeing your captures in the community, and you stop seeing theirs.
 
-If you think something is illegal, you can also write to [info@goworkspain.com](mailto:info@goworkspain.com). Tell us what the content is, where it is, why you think it is illegal, and your name and email.
+If you think something is illegal, you can also write to [soporte@carlector.app](mailto:soporte@carlector.app). Tell us what the content is, where it is, why you think it is illegal, and your name and email.
 
 ## What we do
 
@@ -52,4 +52,4 @@ If we take action against you, we will explain what we did and why, unless the l
 
 ## How to appeal
 
-If you disagree with a decision, write to [info@goworkspain.com](mailto:info@goworkspain.com) within 6 months. Another person from the team will review it and reply within one month at most.
+If you disagree with a decision, write to [soporte@carlector.app](mailto:soporte@carlector.app) within 6 months. Another person from the team will review it and reply within one month at most.

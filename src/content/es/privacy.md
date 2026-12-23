@@ -4,7 +4,7 @@ Versión del {{VERSION}}
 
 ## 1. Quién trata tus datos
 
-El responsable es Mercorent Solutions SL, con NIF B21959457 y domicilio en calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid. Puedes escribirnos a [info@goworkspain.com](mailto:info@goworkspain.com) para cualquier asunto de privacidad.
+El responsable es Mercorent Solutions SL, con NIF B21959457 y domicilio en calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid. Puedes escribirnos a [soporte@carlector.app](mailto:soporte@carlector.app) para cualquier asunto de privacidad.
 
 ## 2. Qué datos tratamos y por qué
 
@@ -97,7 +97,7 @@ Algunos proveedores están fuera del Espacio Económico Europeo. En esos casos u
 
 ## 8. Borrar tu cuenta
 
-Puedes borrar tu cuenta desde tu perfil en la app o como se explica en [carlector.goworkspain.com/legal/delete-account](/legal/delete-account/). Borrar la cuenta no cancela una suscripción: cancélala antes en App Store o Google Play.
+Puedes borrar tu cuenta desde tu perfil en la app o como se explica en [carlector.app/legal/delete-account](/legal/delete-account/). Borrar la cuenta no cancela una suscripción: cancélala antes en App Store o Google Play.
 
 Al borrarla eliminamos tu acceso, perfil, capturas, ubicaciones, colección, amistades, bloqueos, notificaciones, dispositivos, solicitudes de revisión y los reportes que hayas enviado.
 
@@ -111,7 +111,7 @@ Algunos datos no desaparecen en ese momento:
 
 ## 9. Tus derechos
 
-Puedes acceder a tus datos, corregirlos, borrarlos, oponerte a su uso, limitarlo, pedir una copia y retirar tu consentimiento. Escríbenos a [info@goworkspain.com](mailto:info@goworkspain.com) y te responderemos en un mes como máximo.
+Puedes acceder a tus datos, corregirlos, borrarlos, oponerte a su uso, limitarlo, pedir una copia y retirar tu consentimiento. Escríbenos a [soporte@carlector.app](mailto:soporte@carlector.app) y te responderemos en un mes como máximo.
 
 Si crees que no hemos tratado bien tus datos, puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es).
 

@@ -1,6 +1,6 @@
 # Carlector Support
 
-Need help? Write to [info@goworkspain.com](mailto:info@goworkspain.com) and we will get back to you as soon as we can. Tell us your username and what happened; if it is about a scan, also the approximate date.
+Need help? Write to [soporte@carlector.app](mailto:soporte@carlector.app) and we will get back to you as soon as we can. Tell us your username and what happened; if it is about a scan, also the approximate date.
 
 ## Frequently asked questions
 

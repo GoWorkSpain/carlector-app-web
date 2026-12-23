@@ -14,7 +14,7 @@ Your account is deleted straight away.
 
 ## Without the app
 
-If you no longer have the app, write to [info@goworkspain.com](mailto:info@goworkspain.com) from your account's email address, with the subject "Delete my account". We will check that the request comes from you and delete the account within 30 days at most. We will let you know when it is done.
+If you no longer have the app, write to [soporte@carlector.app](mailto:soporte@carlector.app) from your account's email address, with the subject "Delete my account". We will check that the request comes from you and delete the account within 30 days at most. We will let you know when it is done.
 
 ## What is deleted
 

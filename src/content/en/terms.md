@@ -4,7 +4,7 @@ Version of {{VERSION}}
 
 ## 1. Who we are
 
-Carlector is a service of Mercorent Solutions SL, tax ID (NIF) B21959457, with its registered address at calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, Spain, registered in the Madrid Commercial Register (Registro Mercantil de Madrid), section 8, sheet M-853281, entry 1, and email [info@goworkspain.com](mailto:info@goworkspain.com).
+Carlector is a service of Mercorent Solutions SL, tax ID (NIF) B21959457, with its registered address at calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, Spain, registered in the Madrid Commercial Register (Registro Mercantil de Madrid), section 8, sheet M-853281, entry 1, and email [soporte@carlector.app](mailto:soporte@carlector.app).
 
 When you create your account and accept these terms, you enter into a contract with us. The [Privacy Policy](/en/legal/privacy/) and the [Community Guidelines](/en/legal/community-guidelines/) apply together with them.
 
@@ -21,7 +21,7 @@ Weekly challenges, themed albums and their badges are also part of the game. The
 - You must be at least 16 to use the app.
 - If you are under the age of majority, you need permission from a parent or guardian to buy a subscription.
 - You may have only one account, and its details must be real.
-- You are responsible for your password. If you think someone is using your account, write to [info@goworkspain.com](mailto:info@goworkspain.com).
+- You are responsible for your password. If you think someone is using your account, write to [soporte@carlector.app](mailto:soporte@carlector.app).
 
 ## 4. How scanning works
 
@@ -112,4 +112,4 @@ If we change anything important in these terms, we will tell you in the app and 
 
 Spanish law applies. If you are a consumer, you can go to the courts where you live and you keep the mandatory rights of your country of residence.
 
-For any complaint, write to [info@goworkspain.com](mailto:info@goworkspain.com). We do not take part in any consumer arbitration or alternative dispute resolution scheme.
+For any complaint, write to [soporte@carlector.app](mailto:soporte@carlector.app). We do not take part in any consumer arbitration or alternative dispute resolution scheme.

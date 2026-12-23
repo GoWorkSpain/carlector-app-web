@@ -4,7 +4,7 @@ Versión del {{VERSION}}
 
 ## 1. Quiénes somos
 
-Carlector es un servicio de Mercorent Solutions SL, con NIF B21959457, domicilio en calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, inscrita en el Registro Mercantil de Madrid, sección 8, hoja M-853281, inscripción 1.ª, y email [info@goworkspain.com](mailto:info@goworkspain.com).
+Carlector es un servicio de Mercorent Solutions SL, con NIF B21959457, domicilio en calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, inscrita en el Registro Mercantil de Madrid, sección 8, hoja M-853281, inscripción 1.ª, y email [soporte@carlector.app](mailto:soporte@carlector.app).
 
 Al crear tu cuenta y aceptar estos términos, formas un contrato con nosotros. Junto a ellos se aplican la [Política de privacidad](/legal/privacy/) y las [Normas de la comunidad](/legal/community-guidelines/).
 
@@ -21,7 +21,7 @@ Los retos semanales, los álbumes temáticos y sus insignias también son parte 
 - Debes tener al menos 16 años para usar la app.
 - Si eres menor de edad, necesitas el permiso de tu madre, padre o tutor para contratar una suscripción.
 - Puedes tener una sola cuenta, y sus datos deben ser reales.
-- Eres responsable de tu contraseña. Si crees que alguien usa tu cuenta, escríbenos a [info@goworkspain.com](mailto:info@goworkspain.com).
+- Eres responsable de tu contraseña. Si crees que alguien usa tu cuenta, escríbenos a [soporte@carlector.app](mailto:soporte@carlector.app).
 
 ## 4. Cómo funciona el escaneo
 
@@ -112,4 +112,4 @@ Si cambiamos algo importante de estos términos, te lo diremos en la app y te pe
 
 Se aplica la ley española. Si eres consumidor, puedes acudir a los tribunales de tu domicilio y conservas los derechos obligatorios de tu país de residencia.
 
-Para cualquier queja, escríbenos a [info@goworkspain.com](mailto:info@goworkspain.com). No estamos adheridos a ningún sistema de arbitraje ni de resolución alternativa de conflictos de consumo.
+Para cualquier queja, escríbenos a [soporte@carlector.app](mailto:soporte@carlector.app). No estamos adheridos a ningún sistema de arbitraje ni de resolución alternativa de conflictos de consumo.

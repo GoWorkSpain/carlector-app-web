@@ -14,7 +14,7 @@ La cuenta se borra en ese momento.
 
 ## Sin la app
 
-Si ya no tienes la app, escríbenos a [info@goworkspain.com](mailto:info@goworkspain.com) desde el email de tu cuenta, con el asunto «Borrar mi cuenta». Comprobaremos que la petición es tuya y borraremos la cuenta en un plazo máximo de 30 días. Te avisaremos cuando esté hecho.
+Si ya no tienes la app, escríbenos a [soporte@carlector.app](mailto:soporte@carlector.app) desde el email de tu cuenta, con el asunto «Borrar mi cuenta». Comprobaremos que la petición es tuya y borraremos la cuenta en un plazo máximo de 30 días. Te avisaremos cuando esté hecho.
 
 ## Qué se borra
 

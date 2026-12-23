@@ -37,7 +37,7 @@ En nombres, avatares y reportes no se permite:
 
 Puedes reportar a un usuario o una captura desde la app, y bloquear a cualquier usuario. Quien bloqueas deja de ver tus capturas en la comunidad y tú las suyas.
 
-Si crees que hay contenido ilegal, también puedes escribir a [info@goworkspain.com](mailto:info@goworkspain.com). Indica qué contenido es, dónde está, por qué crees que es ilegal, y tu nombre y email.
+Si crees que hay contenido ilegal, también puedes escribir a [soporte@carlector.app](mailto:soporte@carlector.app). Indica qué contenido es, dónde está, por qué crees que es ilegal, y tu nombre y email.
 
 ## Qué hacemos
 
@@ -52,4 +52,4 @@ Si tomamos una medida sobre ti, te explicaremos qué hemos hecho y por qué, sal
 
 ## Cómo reclamar
 
-Si no estás de acuerdo con una decisión, escribe a [info@goworkspain.com](mailto:info@goworkspain.com) en un plazo de 6 meses. Otra persona del equipo la revisará y te responderá en un mes como máximo.
+Si no estás de acuerdo con una decisión, escribe a [soporte@carlector.app](mailto:soporte@carlector.app) en un plazo de 6 meses. Otra persona del equipo la revisará y te responderá en un mes como máximo.

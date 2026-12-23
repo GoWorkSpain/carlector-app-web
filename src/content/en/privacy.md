@@ -4,7 +4,7 @@ Version of {{VERSION}}
 
 ## 1. Who handles your data
 
-The controller is Mercorent Solutions SL, tax ID (NIF) B21959457, with its registered address at calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, Spain. You can write to us at [info@goworkspain.com](mailto:info@goworkspain.com) about any privacy matter.
+The controller is Mercorent Solutions SL, tax ID (NIF) B21959457, with its registered address at calle Marqués de Lozoya 38, escalera izquierda, planta 10, 28007 Madrid, Spain. You can write to us at [soporte@carlector.app](mailto:soporte@carlector.app) about any privacy matter.
 
 ## 2. What data we use and why
 
@@ -97,7 +97,7 @@ Some providers are outside the European Economic Area. In those cases we use the
 
 ## 8. Deleting your account
 
-You can delete your account from your profile in the app or as explained in [carlector.goworkspain.com/en/legal/delete-account](/en/legal/delete-account/). Deleting your account does not cancel a subscription: cancel it first in the App Store or Google Play.
+You can delete your account from your profile in the app or as explained in [carlector.app/en/legal/delete-account](/en/legal/delete-account/). Deleting your account does not cancel a subscription: cancel it first in the App Store or Google Play.
 
 When you delete it, we remove your access, profile, captures, locations, collection, friendships, blocks, notifications, devices, review requests and the reports you have sent.
 
@@ -111,7 +111,7 @@ Some data does not disappear at that moment:
 
 ## 9. Your rights
 
-You can access your data, correct it, delete it, object to its use, restrict it, ask for a copy and withdraw your consent. Write to [info@goworkspain.com](mailto:info@goworkspain.com) and we will reply within one month at most.
+You can access your data, correct it, delete it, object to its use, restrict it, ask for a copy and withdraw your consent. Write to [soporte@carlector.app](mailto:soporte@carlector.app) and we will reply within one month at most.
 
 If you think we have not handled your data properly, you can complain to the [Spanish Data Protection Agency (AEPD)](https://www.aepd.es).
 

@@ -1,6 +1,6 @@
 # Soporte de Carlector
 
-¿Necesitas ayuda? Escríbenos a [info@goworkspain.com](mailto:info@goworkspain.com) y te responderemos lo antes posible. Dinos tu nombre de usuario y qué ha pasado; si es un escaneo, cuéntanos también la fecha aproximada.
+¿Necesitas ayuda? Escríbenos a [soporte@carlector.app](mailto:soporte@carlector.app) y te responderemos lo antes posible. Dinos tu nombre de usuario y qué ha pasado; si es un escaneo, cuéntanos también la fecha aproximada.
 
 ## Preguntas frecuentes
 
