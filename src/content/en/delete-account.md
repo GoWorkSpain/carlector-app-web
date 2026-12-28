@@ -8,7 +8,7 @@ You can delete your Carlector account and its data whenever you want, in two way
 
 1. Open Carlector and sign in.
 2. Go to Profile and scroll down to "Delete account".
-3. Tap "Delete account" and type your email to confirm.
+3. Tap "Delete account" and type your email to confirm. If you sign in with Google or Apple, type your username.
 
 Your account is deleted straight away.
 

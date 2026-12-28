@@ -13,6 +13,7 @@ We only use the data needed for your account, scanning, your collection and the 
 | Data | What for | Legal basis | How long |
 | --- | --- | --- | --- |
 | Account: email, encrypted password, display name, username, language, avatar if any, and sign-in dates | Creating and keeping your account | Contract | Until you delete your account |
+| Signing in with Google or Apple, if you use it: email, the identifier of that account and, with Google, also your name and the address of your profile photo. We do not show that name or photo in the app. Apple lets you hide your email | Opening your account without a password | Contract | Until you delete your account |
 | Invitation code, if you type one when you sign up | Knowing where new players come from | Legitimate interest | Until you delete your account |
 | Scan photos: up to 3 per scan, a crop of the first one and the light the camera measured | Identifying the car and checking it is real, not a photo of a screen | Contract | We do not keep them (section 3) |
 | Scan result: make, model, version, colour, lettering detected, confidence of the analysis, date and status | Creating your capture and, if needed, reviewing it | Contract | Until you delete your account |
@@ -82,14 +83,14 @@ We do not sell your data. We only share it with the providers we need to run the
 | Provider | What for | Data | Where |
 | --- | --- | --- | --- |
 | Supabase | Sign-in and database | Account and app data | Frankfurt, Germany |
-| Amazon Web Services | The app's server | Data that passes through our API | Frankfurt, Germany |
+| Amazon Web Services | The app's server and sending account emails | Data that passes through our API, email and confirmation or recovery codes | Frankfurt, Germany |
+| Google and Apple, if you sign in with them | Confirming who you are | Email and the identifier of your account; with Google, also name and photo | Depends on each company |
 | Google (Gemini) | Analysing scan photos | Photos and request text | United States and other countries where Google has servers |
 | Google Maps (Android) and Apple Maps (iPhone) | Showing maps | Visible map area and technical device data | United States |
 | RevenueCat | Managing the subscription | User identifier and purchases | United States |
 | Apple and Google | Payments and sending notifications | Purchase data and push identifier | Depends on each store |
 | Expo | Sending notifications and app updates | Push identifier, notification text and technical data of the installation | United States |
 | Sentry | Telling us about errors in the app | Error reports | European Union |
-| IONOS | Sending account emails | Email and recovery code | European Union |
 
 Card artwork is created with OpenAI from catalogue data and the car's colour. We do not send OpenAI your photos or your personal data.
 

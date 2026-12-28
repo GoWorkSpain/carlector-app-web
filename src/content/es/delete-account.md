@@ -8,7 +8,7 @@ Puedes borrar tu cuenta de Carlector y sus datos cuando quieras, de dos formas.
 
 1. Abre Carlector e inicia sesión.
 2. Entra en Perfil y baja hasta «Eliminar cuenta».
-3. Pulsa «Eliminar cuenta» y escribe tu email para confirmar.
+3. Pulsa «Eliminar cuenta» y escribe tu email para confirmar. Si entras con Google o Apple, escribe tu nombre de usuario.
 
 La cuenta se borra en ese momento.
 

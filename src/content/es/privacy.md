@@ -13,6 +13,7 @@ Solo tratamos los datos necesarios para que funcionen la cuenta, el escaneo, la 
 | Datos | Para qué | Base legal | Cuánto tiempo |
 | --- | --- | --- | --- |
 | Cuenta: email, contraseña cifrada, nombre visible, nombre de usuario, idioma, avatar si existe y fechas de acceso | Crear y mantener tu cuenta | Contrato | Hasta que borres la cuenta |
+| Entrada con Google o Apple, si la usas: email, identificador de esa cuenta y, con Google, también tu nombre y la dirección de tu foto de perfil. No mostramos ese nombre ni esa foto en la app. Apple te deja ocultar tu email | Abrir tu cuenta sin contraseña | Contrato | Hasta que borres la cuenta |
 | Código de invitación, si escribes uno al registrarte | Saber de dónde vienen los jugadores nuevos | Interés legítimo | Hasta que borres la cuenta |
 | Fotos del escaneo: hasta 3 por escaneo, un recorte de la primera y la luz que midió la cámara | Identificar el coche y comprobar que es real, no una foto de una pantalla | Contrato | No las guardamos (sección 3) |
 | Resultado del escaneo: marca, modelo, versión, color, letras detectadas, confianza del análisis, fecha y estado | Crear tu captura y, si hace falta, revisarla | Contrato | Hasta que borres la cuenta |
@@ -82,14 +83,14 @@ No vendemos tus datos. Solo los compartimos con los proveedores que necesitamos 
 | Proveedor | Para qué | Datos | Dónde |
 | --- | --- | --- | --- |
 | Supabase | Inicio de sesión y base de datos | Datos de cuenta y de la app | Fráncfort, Alemania |
-| Amazon Web Services | Servidor de la app | Datos que pasan por nuestra API | Fráncfort, Alemania |
+| Amazon Web Services | Servidor de la app y envío de los correos de la cuenta | Datos que pasan por nuestra API, email y códigos de confirmación o recuperación | Fráncfort, Alemania |
+| Google y Apple, si entras con ellos | Confirmar quién eres | Email e identificador de tu cuenta; con Google, también nombre y foto | Según cada empresa |
 | Google (Gemini) | Analizar las fotos del escaneo | Fotos y texto de la petición | Estados Unidos y otros países donde Google tiene servidores |
 | Google Maps (Android) y Apple Maps (iPhone) | Mostrar mapas | Zona visible del mapa y datos técnicos del dispositivo | Estados Unidos |
 | RevenueCat | Gestionar la suscripción | Identificador de usuario y compras | Estados Unidos |
 | Apple y Google | Cobros y envío de notificaciones | Datos de compra e identificador push | Según cada tienda |
 | Expo | Enviar notificaciones y actualizaciones de la app | Identificador push, texto del aviso y datos técnicos de la instalación | Estados Unidos |
 | Sentry | Avisarnos de los errores de la app | Informes de errores | Unión Europea |
-| IONOS | Enviar correos de la cuenta | Email y código de recuperación | Unión Europea |
 
 Las ilustraciones de las cartas se crean con OpenAI a partir de los datos del catálogo y del color del coche. No enviamos a OpenAI tus fotos ni tus datos personales.
 
