@@ -21,7 +21,7 @@ const STORES = LAUNCHED
   : null;
 
 /** The date shown as each document's version. Change it whenever a text changes. */
-const VERSION = { es: "18 de diciembre de 2026", en: "18 December 2026" };
+const VERSION = { es: "28 de diciembre de 2026", en: "28 December 2026" };
 
 const LANGS = {
   es: {
