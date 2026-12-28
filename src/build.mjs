@@ -15,7 +15,7 @@ const DOMAIN = "carlector.app";
 const HOME = { es, en };
 
 /** Launch day: set to true and build, and "coming soon" becomes the two store buttons. */
-const LAUNCHED = false;
+const LAUNCHED = true;
 const STORES = LAUNCHED
   ? { play: "https://play.google.com/store/apps/details?id=com.mercorentsolutions.carcollector", apple: "https://apps.apple.com/app/id6794876379" }
   : null;

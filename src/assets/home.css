@@ -147,6 +147,7 @@ html, .home { overflow-x: clip; }
 .demo { max-width: 330px; margin: 12px 0 0; text-align: center; font-size: 14px; line-height: 1.4; color: var(--text-2); }
 
 @media (max-width: 900px) {
+  .hero .stores { justify-content: center; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 34px; min-height: 0; padding: 12px 0 56px; }
   .hero-copy { text-align: center; } .lead { margin: 16px auto 22px; } .try { margin-top: 18px; }
 }
