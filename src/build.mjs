@@ -147,8 +147,10 @@ function layout({ lang, path, title, description, body, bodyClass = "" }) {
 <link rel="canonical" href="https://${DOMAIN}${t.prefix}${path}">
 <link rel="alternate" hreflang="es" href="https://${DOMAIN}${path}">
 <link rel="alternate" hreflang="en" href="https://${DOMAIN}/en${path}">
-<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Carlector">
 <meta property="og:title" content="${escapeHtml(title)}">
@@ -191,6 +193,8 @@ function write(relativePath, html) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 cpSync(join(root, "src", "assets"), join(out, "assets"), { recursive: true });
+// The icons live at the root too: browsers and link previews ask for /favicon.ico on their own.
+cpSync(join(root, "src", "root"), out, { recursive: true });
 writeFileSync(join(out, "CNAME"), `${DOMAIN}\n`);
 writeFileSync(join(out, ".nojekyll"), "");
 
