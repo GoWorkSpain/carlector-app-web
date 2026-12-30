@@ -18,6 +18,13 @@
     params.delete("lang");
   }
 
+  // Most people who are invited do not have the app yet, and without it the phone cannot open the
+  // carlector:// link (Safari shows an error). So the store of their phone comes first.
+  var phone = /iPhone|iPad|iPod/.test(navigator.userAgent) ? "apps.apple.com" : /Android/.test(navigator.userAgent) ? "play.google.com" : null;
+  document.querySelectorAll(".invite .store").forEach(function (store) {
+    store.hidden = Boolean(phone) && store.hostname !== phone;
+  });
+
   var username = (params.get("u") || "").trim().replace(/^@/, "").toLowerCase();
   if (!/^[a-z0-9_]{3,24}$/.test(username)) {
     document.getElementById("invite-help").hidden = true;

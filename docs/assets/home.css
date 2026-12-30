@@ -300,8 +300,8 @@ html, .home { overflow-x: clip; }
 /* ---------- Invitation ---------- */
 .invite { display: grid; justify-items: center; text-align: center; padding: 18px 0 40px; }
 .invite h1 { font-size: clamp(28px, 5vw, 50px); line-height: 1.16; margin: 34px 0 0; } .invite .lead { margin: 16px auto 24px; }
-.invite .button { display: inline-block; background: var(--accent); color: var(--on-accent); border-radius: 999px; padding: 16px 32px; font-weight: 600; font-size: 19px; text-decoration: none; transition: transform 0.15s; } .invite .button:active { transform: scale(0.96); }
-.invite .small { max-width: 480px; color: var(--text-2); margin: 16px auto 0; } .nowrap { white-space: nowrap; } .invite .soon, .invite .stores { margin-top: 26px; }
+.invite .button { display: inline-block; margin-top: 30px; background: transparent; color: var(--text); border: 1.5px solid var(--border-strong); border-radius: 999px; padding: 13px 30px; font-weight: 600; font-size: 18px; text-decoration: none; transition: transform 0.15s; } .invite .button:active { transform: scale(0.96); }
+.invite .small { max-width: 480px; color: var(--text-2); margin: 16px auto 0; } .nowrap { white-space: nowrap; } .invite .soon, .invite .stores { justify-content: center; } .invite .store[hidden] { display: none; }
 
 @media (prefers-reduced-motion: reduce) { .home *, .home *::before, .home *::after, .lights { animation: none !important; transition: none !important; } }
 
