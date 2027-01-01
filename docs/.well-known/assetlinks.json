@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mercorentsolutions.carcollector",
+      "sha256_cert_fingerprints": [
+        "8F:40:64:0B:A0:CA:DC:18:11:E3:1C:F1:A6:B8:8C:EF:21:64:BC:60:15:20:F9:CD:74:CB:1F:BD:CC:C7:CF:FC",
+        "50:49:26:F3:C5:D6:6A:A7:21:A5:1C:CD:4A:E2:91:A6:A3:E1:7A:A0:07:8B:20:F2:00:14:C0:F4:2B:7C:A2:DC",
+        "63:98:30:23:13:4E:8A:C7:45:D8:27:28:3D:14:DA:9C:01:3F:94:8B:73:6E:1E:F4:DA:7C:00:84:12:78:A1:8A"
+      ]
+    }
+  }
+]

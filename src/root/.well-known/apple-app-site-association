@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7TYH27FR94.com.mercorentsolutions.carcollector"],
+        "components": [
+          { "/": "/add/*", "comment": "Invitations" },
+          { "/": "/en/add/*", "comment": "Invitations in English" }
+        ]
+      }
+    ]
+  }
+}
